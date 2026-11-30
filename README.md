@@ -18,7 +18,7 @@
 
 **Play the game:** [Vercel — recommended](https://2mars.vercel.app/) · [itch.io — alternative](https://lialatla23.itch.io/2mars)
 
-**2Mars** turns the planning and operation of a Mars rover mission into an interactive experience. Players define scientific priorities, plan a mission, build a rover under engineering constraints, assess readiness, launch, explore the Martian surface, collect evidence and review the outcome.
+**2Mars** turns the planning operation of a Mars rover mission into an interactive experience. Players define scientific priorities, plan a mission, build a rover under engineering constraints, assess readiness, launch, explore the Martian surface, collect evidence and review the outcome.
 
 The rover you design is the rover you operate. Choices about mass, power, mobility, instruments, storage and communications shape what the mission can accomplish.
 
